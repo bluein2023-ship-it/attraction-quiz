@@ -11,6 +11,6 @@
 - `index.html`：完整独立页面。
 - `.nojekyll`：供静态托管使用。
 
-当前为不上架试做版，未配置自动部署。上传仓库不会主动启用 GitHub Pages。
+已启用 GitHub Pages，在线测试地址：https://bluein2023-ship-it.github.io/attraction-quiz/
 
 本测试仅供娱乐和自我探索，不属于心理诊断，不代表恋爱概率。
